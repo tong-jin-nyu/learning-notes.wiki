@@ -2,7 +2,11 @@ created on: 03/18/2021
 
 updated on: 03/18/2021
 
-# Algorithm
+## Index
+
+- Algorithm (this page)
+- Database
+- Analytics
 
 ## Description
 
