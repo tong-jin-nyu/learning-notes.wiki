@@ -8,4 +8,5 @@ This wiki page includes all the solved algorithm problems on [LeetCode](https://
 
 ## Summary List
 
-1. 05/26/2020 - easy - [Two Sum](https://github.com/tong-jin-nyu/leetcode-notes/blob/master/algorithm/001%201%20Two%20Sum.ipynb)
+- [1 Two Sum](../leetcode-notes/algorithm/1%20Two%20Sum.ipynb) - `Array`
+- [7 Reverse Integer](../leetcode-notes/algorithm/7%20Reverse%20Integer.ipynb) - `Math`, `Stack`

@@ -10,7 +10,7 @@ This wiki page includes all the solved database problems on [LeetCode](https://l
 
 ### Join
 
-- [175 Combine Two Tables](database/175%20Combine%20Two%20Tables.md) - Left join
+- [175 Combine Two Tables](../leetcode-notes/database/175%20Combine%20Two%20Tables.md) - Left join
 - [180 Consecutive Numbers](database/180%20Consecutive%20Numbers.md) - Self join
 - [181 Employees Earning More Than Their Managers](database/181%20Employees%20Earning%20More%20Than%20Their%20Managers.md) - Left join
 - [196 Delete Duplicate Emails](database/196%20Delete%20Duplicate%20Emails.md) - Self join
