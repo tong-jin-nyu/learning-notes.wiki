@@ -19,6 +19,7 @@ This wiki page includes all the solved algorithm problems on [LeetCode](https://
 - [053 Maximum Subarray](https://github.com/tong-jin-nyu/leetcode-notes/blob/master/algorithm/053%20Maximum%20Subarray.ipynb) - `DP`
 - [088 Merge Sorted Array](https://github.com/tong-jin-nyu/leetcode-notes/blob/master/algorithm/088%20Merge%20Sorted%20Array.ipynb) - `Two Pointer`
 - [121 Best Time to Buy and Sell Stock](https://github.com/tong-jin-nyu/leetcode-notes/blob/master/algorithm/121%20Best%20Time%20to%20Buy%20and%20Sell%20Stock.ipynb) - `DP`
+- [118 Pascal's Triangle](https://github.com/tong-jin-nyu/leetcode-notes/blob/master/algorithm/118%20Pascal's%20Triangle.ipynb) -`Math`
 - [217 Contains Duplicates](https://github.com/tong-jin-nyu/leetcode-notes/blob/master/algorithm/217%20Contains%20Duplicates.ipynb) - `Array`
 - [350 Intersection of Two Arrays II](https://github.com/tong-jin-nyu/leetcode-notes/blob/master/algorithm/350%20Intersection%20of%20Two%20Arrays%20II.ipynb) - `Hash Table`, `Two Pointer`
 - [566 Reshape the Matrix](https://github.com/tong-jin-nyu/leetcode-notes/blob/master/algorithm/566%20Reshape%20the%20Matrix.ipynb) - `Two Pointer`
