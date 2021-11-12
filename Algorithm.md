@@ -22,4 +22,5 @@ This wiki page includes all the solved algorithm problems on [LeetCode](https://
 - [118 Pascal's Triangle](https://github.com/tong-jin-nyu/leetcode-notes/blob/master/algorithm/118%20Pascal's%20Triangle.ipynb) -`Math`
 - [217 Contains Duplicates](https://github.com/tong-jin-nyu/leetcode-notes/blob/master/algorithm/217%20Contains%20Duplicates.ipynb) - `Array`
 - [350 Intersection of Two Arrays II](https://github.com/tong-jin-nyu/leetcode-notes/blob/master/algorithm/350%20Intersection%20of%20Two%20Arrays%20II.ipynb) - `Hash Table`, `Two Pointer`
+- [387 First Unique Character in a String](https://github.com/tong-jin-nyu/leetcode-notes/blob/master/algorithm/387%20First%20Unique%20Character%20in%20a%20String.ipynb) - `String`
 - [566 Reshape the Matrix](https://github.com/tong-jin-nyu/leetcode-notes/blob/master/algorithm/566%20Reshape%20the%20Matrix.ipynb) - `Two Pointer`
