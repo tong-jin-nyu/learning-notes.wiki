@@ -21,6 +21,7 @@ This wiki page includes all the solved algorithm problems on [LeetCode](https://
 - [073 Set Matrix Zeroes (medium)](https://github.com/tong-jin-nyu/leetcode-notes/blob/master/algorithm/073%20Set%20Matrix%20Zeroes.ipynb) - `Matrix`, `Arrays`
 - [088 Merge Sorted Array](https://github.com/tong-jin-nyu/leetcode-notes/blob/master/algorithm/088%20Merge%20Sorted%20Array.ipynb) - `Two Pointer`
 - [121 Best Time to Buy and Sell Stock](https://github.com/tong-jin-nyu/leetcode-notes/blob/master/algorithm/121%20Best%20Time%20to%20Buy%20and%20Sell%20Stock.ipynb) - `DP`
+- [141 Linked List Cycle](https://github.com/tong-jin-nyu/leetcode-notes/blob/master/algorithm/141%20Linked%20List%20Cycle.ipynb) - `Hash Table`, `Linked List`
 - [118 Pascal's Triangle](https://github.com/tong-jin-nyu/leetcode-notes/blob/master/algorithm/118%20Pascal's%20Triangle.ipynb) -`Math`
 - [217 Contains Duplicates](https://github.com/tong-jin-nyu/leetcode-notes/blob/master/algorithm/217%20Contains%20Duplicates.ipynb) - `Arrays`
 - [242 Valid Anagram](https://github.com/tong-jin-nyu/leetcode-notes/blob/master/algorithm/242%20Valid%20Anagram.ipynb) - `Counter`
