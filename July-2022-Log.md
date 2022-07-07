@@ -64,4 +64,7 @@ Modified on: 7/6/2022
 #### 7
 
 - 035, binary search
-- 034
+- 034 *
+- 069
+- 367, binary search
+- 278
