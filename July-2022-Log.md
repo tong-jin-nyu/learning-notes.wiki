@@ -70,3 +70,9 @@ Modified on: 7/6/2022
 - 278, binary search
 - 374, binary search
 - 441, binary search
+
+### 8
+
+- 540
+- 033
+- 
